@@ -581,7 +581,9 @@
                                                                                           ]
                                                                    }
                                             },
-                         "PERCEPTION":  {
+                         "PERCEPTION":  {"CALIBRACAO":{
+        "DESCALIBRADO":["CALIBRAR"]
+      },
                                             "CAIXA DE RADARES":  {
                                                                      "AVARIA":  [
                                                                                     "REPARAR",
@@ -851,7 +853,9 @@
                                                                             ]
                                                             }
                                         },
-                         "POSITIONING":  {
+                         "POSITIONING":  {"CALIBRAÇÃO":{
+        "DESCALIBRADO":["CALIBRAR"]
+      },
                                              "MASTRO FIXAÇÃO DAS ANTENAS GPS":  {
                                                                                     "AVARIA":  [
                                                                                                    "REPARAR",
