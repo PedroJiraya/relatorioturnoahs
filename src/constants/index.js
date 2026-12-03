@@ -74,6 +74,8 @@ export const systems = Object.keys(faultTree);
 
 export const fleetEquipments = [
   'CA5516',
+  'CA5518',
+  'CA5519',
   'CA5525',
   'CA5527',
   'CA5528',
