@@ -94,6 +94,7 @@ export const fleetEquipments = [
   'CA5536',
   'CA5701',
   'CA5702',
+  'CA5703',
   'CA5704',
   'CA5705',
   'CA5706',
